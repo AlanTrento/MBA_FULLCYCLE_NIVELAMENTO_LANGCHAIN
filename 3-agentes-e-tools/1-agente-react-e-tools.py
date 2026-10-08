@@ -121,7 +121,7 @@ agent_executor = AgentExecutor(
     tools=tools,
     verbose=True,
     handle_parsing_errors=True,
-    max_iterations=4,
+    max_iterations=2,
 )
 
 
